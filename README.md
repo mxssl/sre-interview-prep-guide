@@ -139,6 +139,10 @@ Contributions are always welcome!
 - [ ] [Learning Azure](https://docs.microsoft.com/en-us/learn/azure/)
 - [ ] [Hands-On Training with GCP](https://cloud.google.com/training/badges)
 
+## AI
+
+- [ ] [An Open Field Guide to Inference Engineering](https://docs.modelplane.ai/guides/inference-guide)
+
 ## Programming
 
 ### Git
