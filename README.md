@@ -195,6 +195,7 @@ Contributions are always welcome!
 - [ ] [Caching](https://planetscale.com/blog/caching)
 - [ ] [Load Balancing](https://samwho.dev/load-balancing)
 - [ ] [The principles of extreme fault tolerance](https://planetscale.com/blog/the-principles-of-extreme-fault-tolerance)
+- [ ] [Codemia system design practice problems](https://codemia.io/system-design)
 
 ### System design examples
 
