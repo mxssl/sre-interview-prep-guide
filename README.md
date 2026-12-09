@@ -99,6 +99,7 @@ Contributions are always welcome!
 - [ ] [From Linux Primitives to Kubernetes Security Contexts](https://learnkube.com/security-contexts)
 - [ ] [Server-side apply: what happens when you run kubectl apply](https://learnkube.com/server-side-apply-kubernetes)
 - [ ] [What happens inside the Kubernetes API server?](https://learnkube.com/kubernetes-api-explained)
+- [ ] [The mechanics of Kubernetes RBAC and how it connects users to permissions](https://learnkube.com/rbac-kubernetes)
 
 ## Infrastructure as code / Configuration management
 
