@@ -250,6 +250,7 @@ Contributions are always welcome!
 ## Resume
 
 - [ ] [SRE Complete Resume Writing Guide](https://rootly.com/blog/sre-complete-resume-writing-guide)
+- [ ] [Tivrin ATS Resume Score & Job Description Matcher](https://tivrin.com/tools/jd-match)
 
 ## Interview
 
