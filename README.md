@@ -269,6 +269,7 @@ Contributions are always welcome!
 - [ ] [Questions I ask in SRE interviews](https://dev.to/logan/questions-i-ask-in-sre-interviews-a9j)
 - [ ] [DevOps Roadmap: Learn to become a DevOps Engineer or SRE](https://roadmap.sh/devops)
 - [ ] [The Must-Know Terraform Interview Questions](https://devopsknowledge.hashnode.dev/the-must-know-terraform-interview-questions)
+- [ ] [DevOps and SRE Interview Guide](https://github.com/design-gurus/devops-sre-interview)
 
 ### Blogposts
 
