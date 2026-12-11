@@ -100,6 +100,8 @@ Contributions are always welcome!
 - [ ] [Server-side apply: what happens when you run kubectl apply](https://learnkube.com/server-side-apply-kubernetes)
 - [ ] [What happens inside the Kubernetes API server?](https://learnkube.com/kubernetes-api-explained)
 - [ ] [The mechanics of Kubernetes RBAC and how it connects users to permissions](https://learnkube.com/rbac-kubernetes)
+- [ ] [Scaling Kubernetes to 7,500 nodes](https://openai.com/index/scaling-kubernetes-to-7500-nodes)
+- [ ] [Kubernetes cluster with 1 million active nodes](https://bchess.github.io/k8s-1m)
 
 ## Infrastructure as code / Configuration management
 
