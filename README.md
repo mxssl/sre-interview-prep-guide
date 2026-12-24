@@ -61,6 +61,7 @@ Contributions are always welcome!
 - [ ] [lsof](https://www.dedoimedo.com/computers/lsof.html)
 - [ ] [Linux system debugging](https://www.dedoimedo.com/computers/linux-system-debugging-super.html)
 - [ ] [SaaS where users can test their Linux troubleshooting skills](https://sadservers.com)
+- [ ] [Linux troubleshooting questions on disk usage and load average](https://github.com/mrZedov/mentaro-interview-questions/blob/main/linux/README.md)
 
 ## Networking
 
@@ -79,6 +80,7 @@ Contributions are always welcome!
 - [ ] [Containers Patterns](https://l0rd.github.io/containerspatterns)
 - [ ] [Docker Container Anti Patterns](https://blog.couchbase.com/docker-container-anti-patterns/)
 - [ ] [Anti-Patterns When Building Container Images](https://jpetazzo.github.io/2021/11/30/docker-build-container-images-antipatterns)
+- [ ] [Docker troubleshooting questions on published ports and container networking](https://github.com/mrZedov/mentaro-interview-questions/blob/main/docker/README.md)
 
 ## Kubernetes
 
@@ -102,6 +104,7 @@ Contributions are always welcome!
 - [ ] [The mechanics of Kubernetes RBAC and how it connects users to permissions](https://learnkube.com/rbac-kubernetes)
 - [ ] [Scaling Kubernetes to 7,500 nodes](https://openai.com/index/scaling-kubernetes-to-7500-nodes)
 - [ ] [Kubernetes cluster with 1 million active nodes](https://bchess.github.io/k8s-1m)
+- [ ] [Kubernetes troubleshooting questions on scheduling, probes and Service endpoints](https://github.com/mrZedov/mentaro-interview-questions/blob/main/kubernetes/README.md)
 
 ## Infrastructure as code / Configuration management
 
@@ -213,6 +216,7 @@ Contributions are always welcome!
 - [ ] [Setting up Service Monitoring — The Why’s and What’s](https://amitosh.medium.com/the-whys-and-what-s-of-setting-up-service-monitoring-cc1c165ee088)
 - [ ] [How NOT to Measure Latency](https://youtu.be/lJ8ydIuPFeU)
 - [ ] [The four Golden Signals of Kubernetes monitoring](https://sysdig.com/blog/golden-signals-kubernetes)
+- [ ] [OpenTelemetry questions on missing traces, metric labels and sampling](https://github.com/mrZedov/mentaro-interview-questions/blob/main/opentelemetry/README.md)
 
 ### Prometheus
 
