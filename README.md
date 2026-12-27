@@ -198,6 +198,7 @@ Contributions are always welcome!
 - [ ] [Caching](https://planetscale.com/blog/caching)
 - [ ] [Load Balancing](https://samwho.dev/load-balancing)
 - [ ] [The principles of extreme fault tolerance](https://planetscale.com/blog/the-principles-of-extreme-fault-tolerance)
+- [ ] [Introducing Non-Abstract Large System Design (NALSD)](https://sre.google/workbook/non-abstract-design/)
 
 ### System design examples
 
