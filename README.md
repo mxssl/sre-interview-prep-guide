@@ -1,11 +1,10 @@
 # Site Reliability Engineer (SRE) Interview Preparation Guide
 
-This repository is an attempt to consolidate useful resources for Site Reliability Engineer (SRE) interview preparation.
+A curated list of resources to help you prepare for Site Reliability Engineer (SRE) interviews.
 
 ## Contributing
 
-Please take a look at the [contribution guidelines](CONTRIBUTING.md) first.
-Contributions are always welcome!
+Contributions are always welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
 
 ## Basics
 
